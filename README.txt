@@ -1,1 +1,0 @@
-Upload index.html to your GitHub repository root. Settings > Pages > Deploy from a branch > main / root. Logo is embedded in index.html. Existing external images and links require internet. Blogger dynamic posts are not included.
